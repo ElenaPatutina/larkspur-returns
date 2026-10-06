@@ -1,0 +1,23 @@
+name: Idea for an intent
+description: Describe a problem before it becomes an intent.md
+title: "Idea: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What goes wrong today, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What better looks like
+      description: The outcome, not the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: Rules, systems or people this must not break.

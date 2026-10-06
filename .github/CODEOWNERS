@@ -1,0 +1,6 @@
+# Later lines win when several match
+*                     @larkspur-sam
+/intent/              @larkspur-priya
+/specs/**/spec.md     @larkspur-priya @larkspur-tom
+/.claude/skills/refund-policy/ @larkspur-tom
+/CLAUDE.md            @larkspur-sam

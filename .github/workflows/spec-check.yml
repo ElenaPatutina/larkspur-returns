@@ -1,0 +1,12 @@
+name: spec-check
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  spec-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every spec names its intent and its owner
+        run: bash .github/scripts/spec-check.sh
