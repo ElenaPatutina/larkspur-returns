@@ -11,7 +11,7 @@ RET-04 Discounted items are refunded as store credit.
 RET-05 Items marked final sale cannot be returned.
 
 ## Approvals
-APR-01 Refunds over €1,000 need approval by the Finance Manager.
+APR-01 Refunds over €500 need a second approver in Finance.
 
 ## Flagged concerns
 | Flag | Concern | Owner | Status |
