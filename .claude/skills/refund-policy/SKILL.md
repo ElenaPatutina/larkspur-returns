@@ -6,7 +6,7 @@ description: Refund approval limits and return rules for Larkspur Retail. Use wh
 # Refund policy
 
 ## Approvals
-- Refunds over €1,000 need approval by the Finance Manager.
+- Refunds over €500 need a second approver in Finance.
 
 ## Returns
 - Faulty items are always refunded in full.
