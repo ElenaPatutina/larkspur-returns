@@ -9,6 +9,7 @@ RET-02 Electronics may be returned within 14 days of delivery.
 RET-03 Faulty items are always refunded in full, regardless of grade or sale status.
 RET-04 Discounted items are refunded as store credit.
 RET-05 Items marked final sale cannot be returned.
+RET-06 Opened hygiene items cannot be returned, unless they are faulty (see RET-03).
 
 ## Approvals
 APR-01 Refunds over €500 need a second approver in Finance.
