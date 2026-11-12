@@ -4,7 +4,7 @@ Owner: Priya Nair (customer service), Tom Becker (finance)
 Version: 1.0
 
 ## Eligibility
-RET-01 A customer may return an item within 30 days (start date open, see FLAG-01).
+RET-01 A customer may return an item within 30 days of the order date.
 RET-02 Electronics may be returned within 14 days of delivery.
 RET-03 Faulty items are always refunded in full, regardless of grade or sale status.
 RET-04 Discounted items are refunded as store credit.
